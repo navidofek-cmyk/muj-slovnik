@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Můj slovník – podpora / Support</title>
+<style>
+  :root { color-scheme: light dark; --accent: #146B66; --muted: #5f6b69; --line: #dfe5e3; }
+  @media (prefers-color-scheme: dark) { :root { --accent: #6cc9c2; --muted: #a0aaa8; --line: #333b39; } }
+  body { font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; gap: 18px; align-items: center; }
+  header img { width: 88px; height: 88px; border-radius: 20px; }
+  h1 { margin: 0; font-size: 32px; } h1 a { color: inherit; text-decoration: none; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  a { color: var(--accent); }
+  section { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 8px; }
+  h2 { font-size: 24px; margin: 20px 0 8px; } h3 { font-size: 18px; margin: 20px 0 4px; }
+  li { margin: 4px 0; } .date { color: var(--muted); font-size: 15px; } .summary { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <div><h1><a href="./">Můj slovník</a></h1><p>Mluvící věty z karet · iPhone a iPad</p></div>
+</header>
+<p><a href="#cs">Čeština</a> · <a href="#en">English</a> · <a href="privacy.html">Soukromí / Privacy</a></p>
+<section id="cs">
+  <h2>O aplikaci</h2>
+  <p>Můj slovník pomáhá dětem i dospělým, kterým se špatně mluví nebo se učí skládat české věty. Větu poskládáš z barevných karet a zařízení ji přečte nahlas. Funguje bez internetu, bez účtu, bez reklam a bez nákupů.</p>
+  <h2>Nápověda</h2>
+  <h3>Jak poskládám větu?</h3>
+  <p>V záložce <b>Věta</b> klepni na kartu, vyber slovo a jeho tvar, nebo slovo napiš. Pak klepni na <b>Přečti větu</b>.</p>
+  <h3>Jak odeberu kartu?</h3>
+  <p>Klepni na <b>Odebrat karty</b>, potom na každou kartu, kterou nechceš, a nakonec na <b>Hotovo</b>.</p>
+  <h3>Jak smažu slovo ze slovníku?</h3>
+  <p>V záložce <b>Slovník</b> otevři <b>Celý slovník</b> a přetáhni slovo doleva. Vrátíš ho v <b>Pro dospělé → Smazaná slova</b>.</p>
+  <h3>Aplikace nemluví</h3>
+  <p>Zkontroluj hlasitost. V <b>Pro dospělé → Hlas</b> uvidíš, jestli je v zařízení český hlas. Když chybí, stáhni ho v Nastavení → Zpřístupnění, v části o předčítání.</p>
+  <h2>Kontakt</h2>
+  <p>Ivan Dofek, <a href="https://github.com/navidofek-cmyk/muj-slovnik/issues">GitHub Issues</a>. Nepiš tam prosím osobní ani zdravotní údaje, stránka je veřejná.</p>
+</section>
+<section id="en" lang="en">
+  <h2>About</h2>
+  <p>Můj slovník (My Dictionary) is a Czech communication and learning aid. Build a sentence from coloured cards, one colour per part of speech, and the device reads it aloud in Czech. It works offline, with no account, ads or purchases.</p>
+  <h2>Contact</h2>
+  <p>Ivan Dofek, <a href="https://github.com/navidofek-cmyk/muj-slovnik/issues">GitHub Issues</a>. The page is public, so please do not post personal or health information.</p>
+</section>
+</body>
+</html>
